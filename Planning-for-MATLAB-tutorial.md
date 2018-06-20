@@ -65,12 +65,3 @@ ex. go through all thresholds and compute correlation values with binary & origi
 use 2-parameter dynamical model w/ Euler method
 - spike sorting (maybe use Chronux or MatClust, etc)
 - movie making? 
-
-
-## To do:
-Talk to Bill about Boot Camp advertising
-Week after Boot Camp, need to reserve room w/ MATLAB computers (York Hall 2nd floor)
-How many computers do we have?
-GitHub for useful MATLAB functions
-Talk to Erin about pizza and beer
-LU other tutorials & provide links to good ones
